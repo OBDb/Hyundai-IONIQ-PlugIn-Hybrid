@@ -1,0 +1,11 @@
+command_id: 7E0.0121
+test_cases:
+- expected_values:
+    MIL_DIST: 0
+  response: '7E80441210000'
+- expected_values:
+    MIL_DIST: 645
+  response: '7E80441210285'
+- expected_values:
+    MIL_DIST: 788
+  response: '7E80441210314'
