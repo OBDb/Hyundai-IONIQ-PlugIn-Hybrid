@@ -1,0 +1,13 @@
+command_id: 770.778.22BC07
+test_cases:
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    22BC07
+    778100B62BC070809D0
+    778210000000800AAAA
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070809D0
+    778210000000800AAAA

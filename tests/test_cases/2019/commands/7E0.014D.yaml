@@ -1,0 +1,20 @@
+command_id: 7E0.014D
+test_cases:
+- expected_values:
+    MIL_TIME: 0
+  response: 7E804414D0000
+- expected_values:
+    MIL_TIME: 731
+  response: 7E804414D02DB
+- expected_values:
+    MIL_TIME: 732
+  response: 7E804414D02DC
+- expected_values:
+    MIL_TIME: 734
+  response: 7E804414D02DE
+- expected_values:
+    MIL_TIME: 877
+  response: 7E804414D036D
+- expected_values:
+    MIL_TIME: 880
+  response: 7E804414D0370

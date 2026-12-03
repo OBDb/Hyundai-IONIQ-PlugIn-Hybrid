@@ -1,0 +1,42 @@
+command_id: 770.778.22BC07
+test_cases:
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070841DB
+    77821CC00000100AAAA
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070841DB
+    77821CC00000300AAAA
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070841DB
+    77821CC00000900AAAA
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070841DB
+    77821CC00800000AAAA
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070841DB
+    77821CC00800200AAAA
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070841DB
+    77821CC10000100AAAA
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070841DB
+    77821CC10000900AAAA
+- expected_values:
+    IONIQPHEV_DEFOG_LIGHT: 0
+  response: |-
+    778100B62BC070841DB
+    77821CC10800000AAAA
